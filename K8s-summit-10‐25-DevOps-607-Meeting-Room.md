@@ -1,16 +1,20 @@
 Welcome to the k8ssummit wiki!
 
 登入Play with Kubernetes
+
 `https://labs.play-with-k8s.com/`
 
 下載與部署 buildpack CLI 套件 - pack
+
 `yum install -y wget`
 `wget "https://github.com/buildpacks/pack/releases/download/v0.31.0/pack-v0.31.0-linux.tgz"`
-`gzip -d pack-v0.31.0-linux.tgz
+
+`gzip -d pack-v0.31.0-linux.tgz`
 `tar -xvf pack-v0.31.0-linux.tar -C /usr/local/bin/ --no-same-owner pack`
 `pack version`
 
 準備範例程式
+
 `git clone https://github.com/buildpacks/samples`
 `cd samples/apps/java-maven`
 
